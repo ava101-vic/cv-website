@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Victor Ajayi</title>
+
+    <meta name="description" content="Contact Victor Ajayi through email, Linkedin, GitHub or the contact form.">
+    <meta name="author" content="Victor Ajayi">
+</head>
+<body>
+    <header>
+        <h1>Contact Me</h1>
+
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="../index.html">HOME</a></li>
+                <li><a href="pages/education.html">EDUACTION</a></li>
+                <li><a href="pages/contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Get in Touch</h2>
+
+            <p>
+                Feel free to reach out to me through any of the cointact channels below.</p>
+            </p>
+            <ul>
+                <li>Email:<a href="mailto:victorajayi073@gmail.com">victorajayi073@gmail.com</a></li>
+                
+                <li>Phone:<a href="tel:2348153158023">+234 815 315 8023</a></li>
+
+                <li>Linkedin: <a href="https://www.linkedin.com/in/victor-ajayi19"
+                target="_blank" rel="noopener noreferrer"> Visit my Linkedin profile</a></li>
+                
+                <li>GitHub: <a href="https://github.com/ava101-vic"
+                    target="_blank" rel="noopener noreferrer"> Vsit my GitHub profile</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Send Me a Message</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname"
+                    name="fullname" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="opportunity">Job Opportunity</option>
+                        <option value="collaboration">Project Collaboration</option>
+                        <option value="question">General Question</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Preferred Contact Method:</legend>
+
+                    <input type="radio" id="email-contact" name="contact-method"
+                    value="email" required>
+                    <label for="email-contact">Email</label>
+
+                    <input type="radio" id="phone-contact" name="contact-method"
+                    value="phone">
+                    <label for="phone-contact">Phone</label>
+                </fieldset>
+
+                <p>
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message" rows="6" cols="35" required></textarea>
+                </p>
+
+                <buttom type="submit">Send Message</buttom>
+            </form>
+        </section>
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Victor Ajayi. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>
